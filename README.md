@@ -22,4 +22,4 @@ I've built with Vue and TypeScript since 2019. Along the way I've also shipped a
 
 Most of what I've built lives in private company repositories. The repositories here are mostly from my studies and personal practice.
 
-[info@pablomadrigal.dev](mailto:info@pablomadrigal.dev) · [LinkedIn](https://www.linkedin.com/in/pablomadrigal95/) · [En español](https://pablomadrigal.dev/es)
+[info@pablomadrigal.dev](mailto:info@pablomadrigal.dev) · [LinkedIn](https://www.linkedin.com/in/pablomadrigaldev/) · [En español](https://pablomadrigal.dev/es)
